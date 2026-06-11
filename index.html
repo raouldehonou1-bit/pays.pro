@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mon Premier Test API - Pays Pro</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="script.js"></script>
+   
+</head>
+<body>
+
+    <h1>Données du Globe 🌍</h1>
+
+    <div class="search-box">
+        <input type="text" id="nomPays" placeholder="Ex: Maroc, Germany, Espagne...">
+        <button onclick="rechercherPays()">Rechercher</button>
+    </div>
+
+    <div id="loader">Recherche en cours...</div>
+
+    <div id="zoneResultats">
+        <p class="info-item"><span class="info-label">Nom du pays</span><span id="nom" class="info-value"></span></p>
+        <p class="info-item"><span class="info-label">Capitale</span><span id="capitale" class="info-value"></span></p>
+        <p class="info-item"><span class="info-label">Population</span><span id="population" class="info-value"></span></p>
+        <p class="info-item"><span class="info-label">Région</span><span id="region" class="info-value"></span></p>
+        <p class="info-item"><span class="info-label">Sous-région</span><span id="sous-region" class="info-value"></span></p>
+        <p class="info-item"><span class="info-label">Devise Officielle</span><span id="devise" class="info-value"></span></p>
+        <p class="info-item"><span class="info-label">Langue Officielle</span><span id="langue" class="info-value"></span></p>
+        
+        <img id="drapeau" alt="Drapeau du pays" src="">
+    </div>
+
+</body>
+</html>
